@@ -10,3 +10,11 @@ TimoCloud is a standalone software. The Jar is an all-in-one jar containing mult
 3. CORD: When having multiple BungeeCord instances, you can use TimoCloudCord. It is a proxy, just like BungeeCord, and connects players to your BungeeCord instances - depending on algorithms you can choose. You can have as many Cords as you want. If you use multiple Cords, you‘ll probably want to add SRV records to your DNS, each pointing to one of them.
 
 ## Installation
+1. Start the TimoCloud Jar. You probably want to start it in a screen, so type „screen -S core java -jar TimoCloud.jar“
+2. Type „1“ or „core“ to load the core module.
+3. Start the same Jar file again but type „2“ or „base“ to load the base module. It should automatically conmect to the Core.
+
+## Creating first groups
+
+
+Congratulations! Your TimoCloud is now ready!
