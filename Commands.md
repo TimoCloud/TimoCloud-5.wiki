@@ -1,1 +1,0 @@
-Here is an overview of all available commands:
