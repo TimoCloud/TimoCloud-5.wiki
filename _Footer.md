@@ -1,0 +1,1 @@
+If you have any questions, please read the [FAQ](/FAQ), contact us via [support@timo.cloud](mailto:support@timo.cloud) or join our [Discord](https://discord.gg/RTNn4SE)
