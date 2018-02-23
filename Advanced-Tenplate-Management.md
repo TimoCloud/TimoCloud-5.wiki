@@ -1,0 +1,3 @@
+## Random Maps
+
+## Global Templates
