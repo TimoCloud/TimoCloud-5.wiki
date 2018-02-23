@@ -1,0 +1,1 @@
+In TimoCloudBukkit, there is a sign system included. Signs belong to a specific server group and display free servers. A server is called „free“ when its state is not on its group‘s SortOut-list. 
