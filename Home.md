@@ -9,3 +9,4 @@ Here is an overview of the pages:
 6. [API](./6.-API)
 7. [Core Plugins](./7.-Core-Plugins)
 8. [FAQ](./8.-FAQ)
+9. [Firewall](./9.-Firewall)
